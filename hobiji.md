@@ -1,0 +1,1 @@
+Jāt riet un ņaudēt
